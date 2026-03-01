@@ -1,0 +1,56 @@
+[
+   {
+      "author": "J.K",
+      "available": true,
+      "genre": "Fantasy",
+      "isbn": "123-123-123",
+      "issued": false,
+      "price": 70.0,
+      "title": "Harry"
+   },
+   {
+      "author": "J.K Rollins",
+      "available": true,
+      "genre": "Fantasy",
+      "isbn": "123-456-789",
+      "issued": false,
+      "price": 75.0,
+      "title": "Harry Potter blah "
+   },
+   {
+      "author": "jk",
+      "available": true,
+      "genre": "",
+      "isbn": "111212",
+      "issued": true,
+      "price": 75.0,
+      "title": "Lo"
+   },
+   {
+      "author": "ad",
+      "available": true,
+      "genre": "",
+      "isbn": "23",
+      "issued": true,
+      "price": 12.0,
+      "title": "H"
+   },
+   {
+      "author": "asd",
+      "available": true,
+      "genre": "",
+      "isbn": "1221",
+      "issued": true,
+      "price": 12.0,
+      "title": "ahsdj"
+   },
+   {
+      "author": "qwe",
+      "available": true,
+      "genre": "qwee",
+      "isbn": "234",
+      "issued": false,
+      "price": 56.0,
+      "title": "JKD"
+   }
+]

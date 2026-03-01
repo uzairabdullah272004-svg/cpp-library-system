@@ -1,0 +1,29 @@
+[
+   {
+      "author": "J.K Rollins",
+      "available": true,
+      "isbn": "123-456-789",
+      "issued": false,
+      "price": 75.0,
+      "subject": "Fantasy",
+      "title": "Harry Potter"
+   },
+   {
+      "author": "J.K Rollins",
+      "available": true,
+      "isbn": "123-456-789",
+      "issued": false,
+      "price": 75.0,
+      "subject": "Fantasy",
+      "title": "Harry Potter blah "
+   },
+   {
+      "author": "ads",
+      "available": true,
+      "isbn": "123123",
+      "issued": true,
+      "price": 21.0,
+      "subject": "",
+      "title": "Uz"
+   }
+]
